@@ -1,6 +1,6 @@
 # OL3 Aquecedores
 
-> Instalação, manutenção e conserto de aquecedores a gás de passagem (GLP e gás natural) em Jandira e região, na Grande São Paulo. Atendimento 24 horas, inclusive no fim de semana, com atendimento no mesmo dia. Técnico formado pelo SENAI, serviço conforme a norma ABNT NBR 13103.
+> Venda, instalação e manutenção de aquecedores a gás de passagem (GLP e gás natural) em Jandira e região, na Grande São Paulo. Atendimento 24 horas, inclusive no fim de semana. Técnico formado pelo SENAI, serviço conforme a norma ABNT NBR 13103.
 
 ## Dados da empresa
 
@@ -12,15 +12,31 @@
 - Site: https://ol3aquecedores.com.br/
 - Horário: 24 horas, inclusive fim de semana
 - Pagamento: Crédito, débito, Pix e dinheiro
-- Marcas atendidas: Rinnai, Bosch, Komeco, Lorenzetti, Rheem e Heliotek
+- Marcas: Rinnai, Bosch, Komeco, Lorenzetti, Rheem e Heliotek
 - Tipos de gás: GLP (botijão) e gás natural (encanado)
 - Serviço com garantia
 
 ## Serviços
 
-- Instalação de aquecedor a gás: aparelho novo, troca do antigo e troca de chuveiro elétrico por aquecedor a gás, com avaliação de ventilação e exaustão, ligação de água e gás, chaminé e teste de vazamento.
-- Manutenção e revisão: limpeza do queimador e do trocador de calor, regulagem da chama, teste de vazamento, verificação de flexíveis, exaustão, sensores e acendimento. Recomenda-se uma revisão por ano.
-- Conserto e emergência 24 horas: aquecedor que não acende, apaga sozinho, água que não esquenta ou chama amarelada.
+- Venda: Indicamos o modelo certo para os seus chuveiros e o seu tipo de gás. Aparelho, kit e instalação num orçamento só.
+- Instalação: Aparelho novo, troca do antigo ou do chuveiro elétrico. Já comprou o seu? A gente instala.
+- Manutenção: Conserto do aquecedor que não acende, apaga sozinho ou não esquenta. E revisão para ele não chegar a isso.
+
+## Tamanho do aquecedor (referência)
+
+- 1 chuveiro: 15 L/min
+- 2 chuveiros ao mesmo tempo: 20 a 27 L/min
+- 3 ou mais ao mesmo tempo: 27 L/min ou mais
+
+## Perguntas frequentes
+
+- Vocês vendem o aparelho ou só instalam? Os dois. Vendemos o aquecedor já com kit e instalação, ou instalamos o que você comprou.
+- O que está incluso na instalação? Avaliação da ventilação, fixação do aparelho, ligação de água e gás, chaminé, teste de vazamento e orientação de uso. Novo ponto de gás ou de água, furo em concreto e adequação da ventilação são à parte, e só entram se você aprovar no orçamento.
+- Posso instalar no banheiro? Os modelos comuns, não: há risco de intoxicação por monóxido de carbono. O lugar certo é a área de serviço ou outro ambiente ventilado, como pede a NBR 13103.
+- Funciona com botijão e com gás encanado? Sim, mas o aparelho precisa ser do mesmo tipo de gás do imóvel: GLP (botijão) ou GN (encanado). Na dúvida, mande uma foto que a gente confere.
+- Meu aquecedor não acende. O que faço? Veja se o registro de gás está aberto e, se o modelo usa pilhas, troque-as. Não resolveu? Mande uma foto do aparelho e do código de erro, se aparecer.
+- De quanto em quanto tempo devo revisar? Uma vez por ano. A revisão mantém o aquecedor seguro, econômico e ajuda a preservar a garantia do fabricante.
+- Como posso pagar? Cartão de crédito, cartão de débito, Pix ou dinheiro.
 
 ## Cidades atendidas
 
@@ -38,10 +54,3 @@
 - [Cajamar](https://ol3aquecedores.com.br/aquecedor-a-gas-cajamar/): cerca de 30 minutos de Jandira
 - [São Roque](https://ol3aquecedores.com.br/aquecedor-a-gas-sao-roque/): cerca de 30 a 35 minutos de Jandira
 - [Itapecerica da Serra](https://ol3aquecedores.com.br/aquecedor-a-gas-itapecerica-da-serra/): cerca de 35 minutos de Jandira
-
-## Páginas principais
-
-- [Página inicial](https://ol3aquecedores.com.br/)
-- [Instalação](https://ol3aquecedores.com.br/#instalacao)
-- [Manutenção e conserto](https://ol3aquecedores.com.br/#manutencao)
-- [Perguntas frequentes](https://ol3aquecedores.com.br/#duvidas)
